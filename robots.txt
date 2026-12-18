@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shreyas0115.github.io/zoiquest-crawl-lab/sitemap.xml
